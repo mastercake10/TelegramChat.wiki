@@ -1,8 +1,6 @@
 **Home**  
 [Home](https://github.com/mastercake10/TelegramChat/wiki)  
-
 [Creating a new bot](Creating-a-new-bot)
-
 [Sending messages to Minecraft](Sending-messages-to-Minecraft)
 ***
 **For Developers**

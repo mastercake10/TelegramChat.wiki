@@ -3,7 +3,7 @@
 [Creating a new bot](Creating-a-new-bot)  
 [Sending messages to Minecraft](Sending-messages-to-Minecraft)
 ***
-**For Developers**
+**For Developers**  
 [Using the Developer-API](Developer-API)
 ***
 [![GitHub last commit](https://img.shields.io/github/last-commit/mastercake10/TelegramChat.svg)](https://github.com/mastercake10/TelegramChat/commits/master)

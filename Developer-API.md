@@ -37,17 +37,19 @@ import de.Linus122.TelegramComponents.ChatMessageToMc;
 
 public class TelegramListener implements TelegramActionListener {
 
-    @Override
-    public void onSendToMinecraft(ChatMessageToMc arg0) {
-        // TODO Auto-generated method stub
-        
-    }
+   @Override
+   public void onSendToMinecraft(ChatMessageToMc msg) {
+       if (msg.text.contains("swearword")) {
+            msg.setCancelled();
+       }
+   }
 
-    @Override
-    public void onSendToTelegram(Chat arg0) {
-        // TODO Auto-generated method stub
-        
-    }
+   @Override
+   public void onSendToTelegram(ChatMessageToTelegram msg) {
+       if (msg.content.contains("swearword")) {
+            msg.setCancelled();
+       }  
+   }
 
 }
 ```

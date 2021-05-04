@@ -1,4 +1,21 @@
 Since version 1.0.9.9, TelegramChat offers an API for sending messages from Minecraft to Telegram and vice versa.
+## Maven
+
+```xml
+<repositories>
+	<repository>
+		<id>spaceio-repo</id>
+		<url>https://repo.spaceio.xyz/repository/maven-public/</url>
+	</repository>
+</repositories>
+<dependencies>
+	<dependency>
+		<groupId>xyz.spaceio</groupId>
+		<artifactId>telegramchat</artifactId>
+		<version>latest</version>
+	</dependency>
+</dependencies>
+```
 
 ## Sending messages
 
